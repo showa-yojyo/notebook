@@ -41,3 +41,11 @@ Python ノート
    ./pandas/index
    ./pygame
    ./yt-dlp
+
+図書・書籍・教科書・仕様書
+================================================================================
+
+* :doc:`/reading/hosoda10/index`
+* :doc:`/reading/gorelick14`
+* :doc:`/reading/saha16`
+* :doc:`/reading/slatkin16`

@@ -32,3 +32,14 @@
    Phone Link / Link to Windows 利用ノート <https://gist.github.com/showa-yojyo/8a598d3cce83faa1d7244b56c7152e9a>
    自動化ノート <https://gist.github.com/showa-yojyo/c485cb849862525fa540b395c70a4c69>
    android
+
+図書・書籍・教科書・仕様書
+================================================================================
+
+* :doc:`/reading/yamamoto05/index`
+* `LibreOffice Getting Started Guide 読書ノート
+  <https://showa-yojyo.github.io/libreoffice-notes/common/>`__
+* `LibreOffice Calc Guide 読書ノート
+  <https://showa-yojyo.github.io/libreoffice-notes/calc-guide/>`__
+* `LibreOffice Writer Guide 読書ノート
+  <https://showa-yojyo.github.io/libreoffice-notes/writer-guide/>`__
