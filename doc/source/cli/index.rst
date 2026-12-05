@@ -21,3 +21,14 @@ CLI ノート
    winget
    WSL から Android に usbipd でマウントする手順ノート <https://gist.github.com/showa-yojyo/34eeab0cf8d25bc23b08358cada3ca65>
    eza 利用ノート <https://gist.github.com/showa-yojyo/71f56ca3a5a784ead976bfa9d07d7344>
+
+図書・書籍・教科書・仕様書
+================================================================================
+
+* :doc:`/reading/loeliger09`
+* `入門モダン Linux 読書ノート
+  <https://gist.github.com/showa-yojyo/caf7c68a253184fd07ac5e78cf9270f8>`__
+* `Efficient Linux コマンドライン読書ノート
+  <https://gist.github.com/showa-yojyo/c5236f82fd15c5aca1eb38f672956c00>`__
+* `WSL Documentation 読書ノート
+  <https://gist.github.com/showa-yojyo/07644b4ded83b434589affdf6dcccfb4>`__
