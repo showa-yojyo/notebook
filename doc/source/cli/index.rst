@@ -21,6 +21,8 @@ CLI ノート
    winget
    WSL から Android に usbipd でマウントする手順ノート <https://gist.github.com/showa-yojyo/34eeab0cf8d25bc23b08358cada3ca65>
    eza 利用ノート <https://gist.github.com/showa-yojyo/71f56ca3a5a784ead976bfa9d07d7344>
+   Windows Developer Configuration 学習帖 <https://gist.github.com/showa-yojyo/c6fcdaa553ab4471b5928cead0825523>
+   comfort-shell-bootstrap.sh 分析帖 <https://gist.github.com/showa-yojyo/3bcaebef06f71b0164a1fcb5eb1eaf93>
 
 図書・書籍・教科書・仕様書
 ================================================================================

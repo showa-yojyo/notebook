@@ -5,6 +5,7 @@
 .. toctree::
    :maxdepth: 1
 
+   Windows developer tools 学習帖 <https://gist.github.com/showa-yojyo/2ecf741c3b4e4b905b0750eecc4403a6>
    regex
    css-selector
    xpath
