@@ -22,11 +22,11 @@ copyright = f'1999-{date.today().year}, {author} All rights reserved'
 
 # The short X.Y version.
 # The major project version, used as the replacement for |version|.
-version = '1.7'
+version = '1.8'
 
 # The full project version, used as the replacement for |release| and e.g. in
 # the HTML templates.
-release = '1.7'
+release = '1.8'
 
 # -- General configuration -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
@@ -164,5 +164,5 @@ todo_include_todos = True
 # https://github.com/mgaitan/sphinxcontrib-mermaid
 
 # See html_js_files
-mermaid_version = ""
-mermaid_init_js = ""
+# mermaid_version = ""
+# mermaid_init_js = ""
